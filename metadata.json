@@ -1,0 +1,7 @@
+{
+  "name": "TravelLog Agentic Documentary",
+  "description": "An autonomous AI agent that researches your travel photos via Google Search and crafts a grounded, narrated documentary.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
